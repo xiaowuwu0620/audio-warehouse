@@ -14,4 +14,6 @@ Install this skill in WorkBuddy to enable retrieval of public domain classical m
 
 ## License
 
-Skill instructions are released for public use. Audio files retrieved via this skill are public domain (PD-US / PD-EU-audio) as indicated on Wikimedia Commons.
+The skill instructions and documentation in this repository are licensed under the [MIT License](./LICENSE).
+
+This license does not cover music or recordings found through the skill. Before reusing audio, review the file description on Wikimedia Commons and verify the rights to both the composition and the specific recording in your jurisdiction. See the [Commons reuse guide](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia).
